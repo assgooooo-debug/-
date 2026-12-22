@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="關於森日咖啡 SUNRISE CAFÉ — 品牌創立故事、經營理念、咖啡豆與手作食材介紹。">
+  <title>森日咖啡 SUNRISE CAFÉ｜關於我們</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title-zh="森日咖啡 SUNRISE CAFÉ｜關於我們" data-title-en="SUNRISE CAFÉ | About Us">
+  <a href="#main-content" class="skip-link" data-i18n="skip_content">跳至主要內容</a>
+
+  <!-- Announcement Marquee -->
+  <div class="marquee-bar" role="region" aria-label="Latest announcements">
+    <span class="marquee-label" data-i18n="marquee_label">最新消息</span>
+    <div class="marquee-viewport">
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </div>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="森日咖啡 SUNRISE CAFÉ Home">
+        <svg class="brand-logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.4" opacity="0.35"/>
+          <path d="M9 24.5H31" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M13 24.5C13 20.634 16.134 17.5 20 17.5C23.866 17.5 27 20.634 27 24.5" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M20 10.5V13.5M12.5 14L14.6 16.1M27.5 14L25.4 16.1" stroke="#667252" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M15.5 28.5C17.5 30.2 22.5 30.2 24.5 28.5" stroke="#667252" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-logo-text">
+          <span class="brand-logo-zh" data-i18n="brand_zh">森日咖啡</span>
+          <span class="brand-logo-en" data-i18n="brand_en">SUNRISE CAFÉ</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">首頁</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">關於我們</a>
+        <a href="menu.html" class="nav-link" data-i18n="nav_menu">菜單介紹</a>
+        <a href="news.html" class="nav-link" data-i18n="nav_news">最新消息</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">環境相簿</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">聯絡我們</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" data-i18n="lang_btn" data-i18n-aria="lang_btn_aria" aria-label="切換至英文">EN</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" data-i18n-aria="menu_open_aria" aria-label="開啟導覽選單">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="nav-mobile-overlay" id="mobileMenuOverlay"></div>
+  <aside class="nav-mobile" id="mobileMenu" aria-hidden="true" aria-label="Mobile Navigation">
+    <div>
+      <div class="nav-mobile-header">
+        <span class="brand-logo-text">
+          <span class="brand-logo-zh" data-i18n="brand_zh">森日咖啡</span>
+          <span class="brand-logo-en" data-i18n="brand_en">SUNRISE CAFÉ</span>
+        </span>
+        <button type="button" class="nav-mobile-close" id="mobileMenuClose" data-i18n-aria="menu_close_aria" aria-label="關閉導覽選單">×</button>
+      </div>
+      <nav class="nav-mobile-list">
+        <a href="index.html" class="nav-mobile-link" data-i18n="nav_home">首頁</a>
+        <a href="about.html" class="nav-mobile-link" data-i18n="nav_about">關於我們</a>
+        <a href="menu.html" class="nav-mobile-link" data-i18n="nav_menu">菜單介紹</a>
+        <a href="news.html" class="nav-mobile-link" data-i18n="nav_news">最新消息</a>
+        <a href="gallery.html" class="nav-mobile-link" data-i18n="nav_gallery">環境相簿</a>
+        <a href="contact.html" class="nav-mobile-link" data-i18n="nav_contact">聯絡我們</a>
+      </nav>
+    </div>
+    <div class="nav-mobile-footer">
+      <p data-i18n="brand_tagline">在日常裡，尋找一杯咖啡的溫度。</p>
+      <p data-i18n="footer_hours">時間：週二至週日 09:00 – 19:00（週一公休）</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="page-banner-bg">
+        <img src="images/about-bar.jpg" alt="咖啡師專注手沖咖啡" width="1200" height="800">
+      </div>
+      <div class="container">
+        <p class="page-banner-en">ABOUT US</p>
+        <h1 class="page-banner-title" data-i18n="about_banner_title">關於森日</h1>
+        <p class="page-banner-desc" data-i18n="about_banner_desc">以日系簡約與自然溫度為初衷，我們把陽光、木香與好咖啡揉進日常的每一個片刻。</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="crumb_home">首頁</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav_about">關於我們</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Brand Origin Story -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-media reveal">
+            <img src="images/about-corner.jpg" alt="森日咖啡木質窗邊空間" loading="lazy" width="960" height="720">
+          </div>
+          <div class="split-body reveal reveal-delay-1">
+            <span class="section-eyebrow" data-i18n="about_story_eyebrow">OUR ORIGIN</span>
+            <h2 class="section-title" data-i18n="about_story_title">從一扇迎向晨光的木窗開始</h2>
+            <p data-i18n="about_story_p1">2021 年初春，兩位熱愛旅行與手沖咖啡的創辦人，在都市靜謐的巷弄裡遇見了這間擁有大面落地窗的老空間。陽光從清晨八點緩緩斜射進室內，映照著斑駁白牆與微風搖曳的橄欖樹影——「森日咖啡 SUNRISE CAFÉ」便由此而生。</p>
+            <p data-i18n="about_story_p2">「森」代表自然、草木與呼吸感；「日」象徵初升的陽光與日常的溫暖。我們不追求喧囂的打卡裝飾，而是希望打造一間讓人願意一再回來、像家一般自在安靜的社區咖啡廳。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Pillars -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about_philo_eyebrow">PHILOSOPHY</span>
+          <h2 class="section-title" data-i18n="about_philo_title">三大品牌經營理念</h2>
+          <p class="section-subtitle" data-i18n="about_philo_sub">從產地到餐桌，每一個細節都承載著我們對生活質感的堅持。</p>
+        </div>
+        <div class="grid-3">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3 class="pillar-title" data-i18n="pillar1_title">自然療癒的空間美學</h3>
+            <p class="pillar-text" data-i18n="pillar1_text">運用奶油白牆面、溫潤原木、亞麻織品與常綠植栽，保留充足留白，讓視覺與心靈同時放鬆。</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+            </div>
+            <h3 class="pillar-title" data-i18n="pillar2_title">透明新鮮的咖啡烘焙</h3>
+            <p class="pillar-text" data-i18n="pillar2_text">每週小批自家烘焙，嚴選單一產區莊園豆，記錄最佳養豆期與沖煮參數，呈現乾淨明亮的風味層次。</p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4c0 2 2 3 2 6h4c0-3 2-4 2-6a4 4 0 0 0-4-4Z"/><path d="M5 16h14l-1.5 5h-11Z"/><path d="M4 12h16"/></svg>
+            </div>
+            <h3 class="pillar-title" data-i18n="pillar3_title">誠實純粹的手作甜點</h3>
+            <p class="pillar-text" data-i18n="pillar3_text">選用日本麵粉、放牧雞蛋與北海道十勝鮮奶油，堅持減糖配方，每日清晨出爐，與咖啡完美平衡。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beans & Ingredients -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid split-grid--reverse">
+          <div class="split-media reveal">
+            <img src="images/about-beans.jpg" alt="嚴選淺焙咖啡豆與濾掛包" loading="lazy" width="960" height="720">
+          </div>
+          <div class="split-body reveal reveal-delay-1">
+            <span class="section-eyebrow" data-i18n="about_beans_eyebrow">BEANS &amp; INGREDIENTS</span>
+            <h2 class="section-title" data-i18n="about_beans_title">嚴選咖啡豆與安心食材</h2>
+            <p data-i18n="about_beans_p1">我們與多家致力於永續耕作的生豆貿易商合作，精選來自衣索比亞、瓜地馬拉、肯亞與哥倫比亞的高海拔阿拉比卡咖啡豆，依照季節氣候微調中淺烘焙曲線，展現花香、柑橘與堅果的天然甜感。</p>
+            <p data-i18n="about_beans_p2">茶飲系列嚴選京都宇治一番茶與炭火焙茶；輕食麵包則使用天然魯邦種發酵生吐司與初榨橄欖油，讓每一口都吃得到食材原味。</p>
+            <div class="btn-group" style="margin-top:24px;">
+              <a href="menu.html" class="btn btn--primary" data-i18n="btn_view_menu">探索菜單</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft Process -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about_craft_eyebrow">CRAFT PROCESS</span>
+          <h2 class="section-title" data-i18n="about_craft_title">一杯森日咖啡的製作特色</h2>
+          <p class="section-subtitle" data-i18n="about_craft_sub">對溫度、時間與水流的細微講究，只為忠實呈現咖啡豆最動人的香氣。</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3 class="step-title" data-i18n="craft1_title">杯測與挑豆</h3>
+            <p class="step-text" data-i18n="craft1_text">每批生豆與熟豆皆經人工二次篩選，剔除瑕疵豆並透過杯測確認乾淨度與甜感。</p>
+          </div>
+          <div class="step-card reveal reveal-delay-1">
+            <div class="step-num">02</div>
+            <h3 class="step-title" data-i18n="craft2_title">精準水質與溫控</h3>
+            <p class="step-text" data-i18n="craft2_text">使用軟化過濾水，依烘焙度設定 88°C–93°C 沖煮水溫，讓酸質與苦甜恰到好處。</p>
+          </div>
+          <div class="step-card reveal reveal-delay-2">
+            <div class="step-num">03</div>
+            <h3 class="step-title" data-i18n="craft3_title">V60 職人手沖</h3>
+            <p class="step-text" data-i18n="craft3_text">以三段式注水與 30 秒悶蒸喚醒咖啡芳香，搭配陶製濾杯鎖住溫潤圓融的口感。</p>
+          </div>
+          <div class="step-card reveal reveal-delay-3">
+            <div class="step-num">04</div>
+            <h3 class="step-title" data-i18n="craft4_title">陶藝器皿盛裝</h3>
+            <p class="step-text" data-i18n="craft4_text">特邀在地陶藝家手作霧面茶碗與咖啡杯，圓潤杯緣貼合唇觸，讓飲用更有溫度。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Space & Ambience -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-media reveal">
+            <img src="images/hero-cafe.jpg" alt="森日咖啡明亮店內空間" loading="lazy" width="1600" height="900">
+          </div>
+          <div class="split-body reveal reveal-delay-1">
+            <span class="section-eyebrow" data-i18n="about_space_eyebrow">SPACE &amp; AMBIENCE</span>
+            <h2 class="section-title" data-i18n="about_space_title">留白、光影與咖啡香交織的空間</h2>
+            <p data-i18n="about_space_p1">全店規劃 28 個寬敞座位，刻意拉大桌距，讓交談保持舒適分貝。窗邊臥榻區是早晨閱讀的熱門角落；長型原木吧台則歡迎喜愛近距離欣賞沖煮過程的咖啡迷。</p>
+            <p data-i18n="about_space_p2">角落備有免費 Wi-Fi 與少量插座，並播放輕柔的原聲木吉他與爵士樂，無論獨處或小聚，都能擁有自在節奏。</p>
+            <div class="btn-group" style="margin-top:24px;">
+              <a href="gallery.html" class="btn btn--outline" data-i18n="btn_view_gallery">瀏覽環境相簿</a>
+              <a href="contact.html" class="btn btn--olive" data-i18n="btn_contact">聯絡我們</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Video -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="home_video_eyebrow">BRAND FILM</span>
+          <h2 class="section-title" data-i18n="home_video_title">森日晨光・咖啡日常影像</h2>
+          <p class="section-subtitle" data-i18n="home_video_sub">從磨豆、悶蒸到緩慢注水，透過影像感受一杯手沖咖啡與空間呼吸的節奏。</p>
+        </div>
+        <div class="video-wrap reveal">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/AI4ynXzkSQo?rel=0"
+            title="Sunrise Café Pour-Over Technique Video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="video-caption" data-i18n="home_video_caption">※ 示範嵌入咖啡沖煮形象影片（可於原始碼更換為品牌專屬 YouTube 影片連結）。</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <svg class="brand-logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.4" opacity="0.45"/>
+              <path d="M9 24.5H31" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M13 24.5C13 20.634 16.134 17.5 20 17.5C23.866 17.5 27 20.634 27 24.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M20 10.5V13.5M12.5 14L14.6 16.1M27.5 14L25.4 16.1" stroke="#C9D2B8" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-logo-text">
+              <span class="brand-logo-zh" data-i18n="brand_zh">森日咖啡</span>
+              <span class="brand-logo-en" data-i18n="brand_en">SUNRISE CAFÉ</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer_desc">在日常裡，尋找一杯咖啡的溫度。以日系簡約的自然美學、每日現烘的單品咖啡與減糖手作甜點，陪伴您的每一段溫柔時光。</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_nav_title">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">首頁</a></li>
+            <li><a href="about.html" data-i18n="nav_about">關於我們</a></li>
+            <li><a href="menu.html" data-i18n="nav_menu">菜單介紹</a></li>
+            <li><a href="news.html" data-i18n="nav_news">最新消息</a></li>
+            <li><a href="gallery.html" data-i18n="nav_gallery">環境相簿</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">聯絡我們</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h3 class="footer-heading" data-i18n="footer_contact_title">聯絡與營業</h3>
+          <ul class="footer-contact-list">
+            <li data-i18n="footer_addr">地址：台北市大安區青田街 12 巷 8 號（示範）</li>
+            <li data-i18n="footer_phone">電話：(02) 2345-6789（示範）</li>
+            <li data-i18n="footer_hours">時間：週二至週日 09:00 – 19:00（週一公休）</li>
+            <li data-i18n="footer_email">信箱：hello@sunrisecafe.demo</li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="copyright">© 2026 森日咖啡 SUNRISE CAFÉ. 大學網頁設計期末專題展示網站。</p>
+        <div class="visitor-counter" data-i18n-title="visitor_title" title="此計數僅保存於您目前瀏覽器的 localStorage，作為前端功能示範，並非真實全站總流量統計。">
+          <span data-i18n="visitor_label">瀏覽器端示範訪客計數：</span>
+          <strong data-visitor-count>1</strong>
+          <span data-i18n="visitor_unit">次</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" data-i18n-aria="back_to_top_aria" aria-label="回到頂部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
